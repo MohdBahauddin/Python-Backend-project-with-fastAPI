@@ -27,7 +27,7 @@ async def readItem(request:Request):
         )
 
     return templates.TemplateResponse(
-        request=Request,
+        request=request,
         name="index.html",  # fetch index.html file
         context={"request":request,
                  "newDocs":newDocs},

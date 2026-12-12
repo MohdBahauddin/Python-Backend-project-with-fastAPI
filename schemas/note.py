@@ -1,7 +1,7 @@
 def noteEntity(item) -> dict:
     return {
         "_id": str(item["_id"]),
-        "title": item["titel"],
+        "title": item["title"],
         "desc": item["desc"],
         "important": item["important"],
     }
